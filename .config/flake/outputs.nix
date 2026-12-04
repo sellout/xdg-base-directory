@@ -123,6 +123,9 @@ in
       nixifyGhcVersion = version:
         "ghc" + nixpkgs.lib.replaceStrings ["."] [""] version;
 
+      ## The version `pkgs.haskellPackages` uses. In Nixpkgs 26.11, that’s a
+      ## pre-release snapshot of 9.12.5 (`haskell.compiler.ghc9125`).
+      ##
       ## TODO: Extract this automatically from `pkgs.haskellPackages`.
       defaultGhcVersion = "9.12.5";
 

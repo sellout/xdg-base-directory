@@ -85,7 +85,7 @@ Perhaps partially because of its popularity, the XDG Base Directory spec has tak
 
 #### What files go where?
 
-The spec is fairly sparse with regard to explaining what belongs in each location. Other, unofficial, sources try to give more guidance.
+The spec is fairly sparse about explaining what belongs in each location. Other, unofficial, sources try to give more guidance.
 
 ### licensing
 

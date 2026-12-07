@@ -61,6 +61,9 @@ constraints:
   -- These are the first yaya relases wihout `--package-trust`
   yaya >= 0.6.2.2,
   yaya-containers >= 0.1.2.1,
+  -- Cabal 3.10.3 allows Win32 >= 2.3.0.0, but imports
+  -- "System.Win32.Info.Version", which arrived in Win32 2.5.0.0.
+  any.Win32 >= 2.5.0.0,
 
 if impl(ghc == 9.4.1)
   constraints:
